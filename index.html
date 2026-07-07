@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Communications Console</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================
+        MAIN MENU
+=========================== -->
+
+<div id="menu">
+
+    <h1>
+        COMMUNICATIONS SYSTEM
+    </h1>
+
+    <p id="menuStatus">
+        SYSTEM ONLINE
+    </p>
+
+
+    <button id="startButton">
+        START SABOTAGE
+    </button>
+
+
+</div>
+
+
+
+<!-- ==========================
+        COMMUNICATIONS CONSOLE
+=========================== -->
+
+
+<div id="backgroundGlow"></div>
+
+
+<div id="console">
+
+
+    <div id="title">
+        COMMUNICATIONS ARRAY
+    </div>
+
+
+
+    <div id="screen">
+
+
+        <canvas id="wave"></canvas>
+
+
+        <div id="frequency">
+            100.0 MHz
+        </div>
+
+
+        <div id="status">
+            SEARCHING...
+        </div>
+
+
+
+        <div id="signalContainer">
+
+            <div class="signalBar"></div>
+            <div class="signalBar"></div>
+            <div class="signalBar"></div>
+            <div class="signalBar"></div>
+            <div class="signalBar"></div>
+            <div class="signalBar"></div>
+            <div class="signalBar"></div>
+            <div class="signalBar"></div>
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <!-- RADIO KNOB -->
+
+    <div id="controls">
+
+
+        <div id="knobContainer">
+
+
+            <div id="knob">
+
+
+                <div id="indicator"></div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <!-- STATUS LIGHTS -->
+
+    <div id="lights">
+
+        <div class="light red"></div>
+
+        <div class="light amber"></div>
+
+        <div class="light green"></div>
+
+    </div>
+
+
+
+
+    <!-- COMPLETION MESSAGE -->
+
+    <div id="complete">
+
+        ✔ COMMUNICATIONS RESTORED
+
+    </div>
+
+
+
+    <!-- RETURN BUTTON -->
+
+<button id="returnButton" type="button">
+
+    RETURN TO MENU
+
+</button>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
